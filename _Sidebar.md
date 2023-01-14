@@ -21,12 +21,12 @@
         </ul>
     </li>
     <li class="nav-item dropdown">
-        <a class="nav-link dropdown-toggle" href="#">
+        <a class="nav-link dropdown-toggle" href="https://github.com/SOZ-Faut-etre-Sub/SOZ-FiveM-Server/wiki/Entreprise-Priv%C3%A9e">
           <span class="title">Entreprise Privée</span>
         </a>
         <ul class="dropdown-menu">
             <li>
-                <a class="sidebar-link" href="MTP---Michel-Transport-Petrol">Michel Transport Petrol</a>
+                <a class="sidebar-link" href="https://github.com/SOZ-Faut-etre-Sub/SOZ-FiveM-Server/wiki/MTP---Michel-Transport-Petrol">Michel Transport Petrol</a>
             </li>
             <li>
                 <a class="sidebar-link" href="#">Carl Junior Service</a>
