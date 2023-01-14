@@ -5,7 +5,7 @@
         </a>
     </li>
     <li class="nav-item dropdown">
-        <a class="nav-link dropdown-toggle" href="#">
+        <a class="nav-link dropdown-toggle" href="https://github.com/SOZ-Faut-etre-Sub/SOZ-FiveM-Server/wiki/Entreprise-Service-public">
           <span class="title">Entreprise Publique</span>
         </a>
         <ul class="dropdown-menu">
