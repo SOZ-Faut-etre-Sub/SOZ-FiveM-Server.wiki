@@ -13,7 +13,7 @@
                 <a class="sidebar-link" href="#">LSPD & BCSO - FDO</a>
             </li>
             <li>
-                <a class="sidebar-link" href="#">Los Santos Medical Center</a>
+                <a class="sidebar-link" href="https://github.com/SOZ-Faut-etre-Sub/SOZ-FiveM-Server/wiki/LSMC---Los-Santos-Medical-Center">Los Santos Medical Center</a>
             </li>
             <li>
                 <a class="sidebar-link" href="https://github.com/SOZ-Faut-etre-Sub/SOZ-FiveM-Server/wiki/STONK-Security">STONK Security</a>
