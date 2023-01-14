@@ -13,9 +13,9 @@
 | ----------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------- | ------------------------------------------- | ------------- | -------------------------------------------- |
 | [![MTP](https://i.imgur.com/BMSaiNE.png)](https://github.com/SOZ-Faut-etre-Sub/SOZ-FiveM-Server/wiki/MTP---Michel-Transport-Petrol) | [![CJR](https://i.imgur.com/n2alQ4a.png)](#) | [![CM](https://i.imgur.com/XLi0FRv.png)](#) | [![TN](#)](#) | [![FFS](https://i.imgur.com/7pAQBIq.png)](#) |
 
-| BB                                          | UPW                                          | PAWL                                          | NG                                          | BAUN                                          |
-| ------------------------------------------- | -------------------------------------------- | --------------------------------------------- | ------------------------------------------- | --------------------------------------------- |
-| [![BB](https://i.imgur.com/XjVOZjS.png)](#) | [![UPW](https://i.imgur.com/oYBxIdo.png)](#) | [![PAWL](https://i.imgur.com/4bWdf80.png)](#) | [![NG](https://i.imgur.com/nreyTsk.png)](#) | [![BAUN](https://i.imgur.com/vzeqA6S.png)](#) |
+| BB                                                                                                                  | UPW                                          | PAWL                                          | NG                                          | BAUN                                          |
+| ------------------------------------------------------------------------------------------------------------------- | -------------------------------------------- | --------------------------------------------- | ------------------------------------------- | --------------------------------------------- |
+| [![BB](https://i.imgur.com/XjVOZjS.png)](https://github.com/SOZ-Faut-etre-Sub/SOZ-FiveM-Server/wiki/BB---Blue-Bird) | [![UPW](https://i.imgur.com/oYBxIdo.png)](#) | [![PAWL](https://i.imgur.com/4bWdf80.png)](#) | [![NG](https://i.imgur.com/nreyTsk.png)](#) | [![BAUN](https://i.imgur.com/vzeqA6S.png)](#) |
 
 </div>
 </b>
