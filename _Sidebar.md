@@ -1,0 +1,60 @@
+<ul class="sidebar-menu scrollable position-relative">
+    <li class="nav-item dropdown">
+        <a class="nav-link" href="#">
+          <span class="title">Home</span>
+        </a>
+    </li>
+    <li class="nav-item dropdown">
+        <a class="nav-link dropdown-toggle" href="#">
+          <span class="title">Entreprise Publique</span>
+        </a>
+        <ul class="dropdown-menu">
+            <li>
+                <a class="sidebar-link" href="#">LSPD & BCSO - FDO</a>
+            </li>
+            <li>
+                <a class="sidebar-link" href="#">Los Santos Medical Center</a>
+            </li>
+            <li>
+                <a class="sidebar-link" href="#">STONK Security</a>
+            </li>
+        </ul>
+    </li>
+    <li class="nav-item dropdown">
+        <a class="nav-link dropdown-toggle" href="#">
+          <span class="title">Entreprise Privée</span>
+        </a>
+        <ul class="dropdown-menu">
+            <li>
+                <a class="sidebar-link" href="#">Michel Transport Petrol</a>
+            </li>
+            <li>
+                <a class="sidebar-link" href="#">Carl Junior Service</a>
+            </li>
+            <li>
+                <a class="sidebar-link" href="#">Château Marius</a>
+            </li>
+            <li>
+                <a class="sidebar-link" href="#">Twitch News</a>
+            </li>
+            <li>
+                <a class="sidebar-link" href="#">Fight For Style</a>
+            </li>
+            <li>
+                <a class="sidebar-link" href="#">BlueBird</a>
+            </li>
+            <li>
+                <a class="sidebar-link" href="#">Unexpected Power & Water</a>
+            </li>
+            <li>
+                <a class="sidebar-link" href="#">Pipe and Wooden Leg</a>
+            </li>
+            <li>
+                <a class="sidebar-link" href="#">New Gahray</a>
+            </li>
+            <li>
+                <a class="sidebar-link" href="#">Bahama Unicorn</a>
+            </li>
+        </ul>
+    </li>
+</ul>
