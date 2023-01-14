@@ -38,7 +38,7 @@
                 <a class="sidebar-link" href="#">Twitch News</a>
             </li>
             <li>
-                <a class="sidebar-link" href="#">Fight For Style</a>
+                <a class="sidebar-link" href="https://github.com/SOZ-Faut-etre-Sub/SOZ-FiveM-Server/wiki/FFS---Fight-For-Style">Fight For Style</a>
             </li>
             <li>
                 <a class="sidebar-link" href="https://github.com/SOZ-Faut-etre-Sub/SOZ-FiveM-Server/wiki/BB---Blue-Bird">BlueBird</a>
