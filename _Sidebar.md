@@ -16,7 +16,7 @@
                 <a class="sidebar-link" href="#">Los Santos Medical Center</a>
             </li>
             <li>
-                <a class="sidebar-link" href="#">STONK Security</a>
+                <a class="sidebar-link" href="https://github.com/SOZ-Faut-etre-Sub/SOZ-FiveM-Server/wiki/STONK-Security">STONK Security</a>
             </li>
         </ul>
     </li>
