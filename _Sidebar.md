@@ -1,6 +1,6 @@
 <ul class="sidebar-menu scrollable position-relative">
     <li class="nav-item dropdown">
-        <a class="nav-link" href="#">
+        <a class="nav-link" href="https://github.com/SOZ-Faut-etre-Sub/SOZ-FiveM-Server/wiki">
           <span class="title">Home</span>
         </a>
     </li>
