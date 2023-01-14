@@ -41,7 +41,7 @@
                 <a class="sidebar-link" href="#">Fight For Style</a>
             </li>
             <li>
-                <a class="sidebar-link" href="#">BlueBird</a>
+                <a class="sidebar-link" href="https://github.com/SOZ-Faut-etre-Sub/SOZ-FiveM-Server/wiki/BB---Blue-Bird">BlueBird</a>
             </li>
             <li>
                 <a class="sidebar-link" href="#">Unexpected Power & Water</a>
