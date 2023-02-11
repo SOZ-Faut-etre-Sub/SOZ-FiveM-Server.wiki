@@ -33,7 +33,7 @@
 - **Les deux services sont sous la responsabilité du Federal Bureau of Investigation (FBI).** <br> <br>
 
 <div dir="ltr" style="margin-left:0pt;" align="center">
-**Liste des grades, du plus gradé au moins gradé :** <br>
+Liste des grades, du plus gradé au moins gradé : <br>
 
 | LSPD            | BCSO           |
 | --------------- | -------------- |
