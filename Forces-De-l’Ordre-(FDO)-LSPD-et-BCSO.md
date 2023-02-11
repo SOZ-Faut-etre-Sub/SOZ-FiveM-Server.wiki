@@ -1,3 +1,7 @@
+<html>
+<body>
+
+
 <!--START FDO -->
 
 <b style="font-weight:normal;" id="docs-internal-guid-e6e82f72-7fff-7f1d-e9e6-935695ddb79b">
@@ -33,7 +37,7 @@
 - **Les deux services sont sous la responsabilité du Federal Bureau of Investigation (FBI).** <br> <br>
 
 <div dir="ltr" style="margin-left:0pt;" align="center">
-Liste des grades, du plus gradé au moins gradé : <br>
+**Liste des grades, du plus gradé au moins gradé :** <br>
 
 | LSPD            | BCSO           |
 | --------------- | -------------- |
@@ -124,7 +128,7 @@ Liste des grades, du plus gradé au moins gradé : <br>
 
 | LSPD                                                       | BCSO                                                       |
 | ---------------------------------------------------------- | ---------------------------------------------------------- |
-| ![Prise de service LSPD](https://i.imgur.com/2G5FJJu.jpeg) | ![Prise de service BCSO](https://i.imgur.com/Z4I6jSE.jpeg) |
+| ![Prise de service LSPD](https://i.imgur.com/eaXJtZd.jpeg) | ![Prise de service BCSO](https://i.imgur.com/gVLpqWA.jpeg) |
 
 </div> <br>
 
@@ -176,3 +180,6 @@ Liste des grades, du plus gradé au moins gradé : <br>
 </b>
 
 <!--END FDO -->
+
+</body>
+</html>
