@@ -22,7 +22,7 @@
 
 ## Le Travail
 
-![Menu F3](https://i.imgur.com/Tu7Tix2.png) <br>
+![Menu F3](https://i.imgur.com/Tu7Tix2.png)
 
 - Menu F3 du métier <br>
 
