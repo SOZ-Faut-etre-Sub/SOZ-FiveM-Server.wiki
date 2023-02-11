@@ -180,7 +180,7 @@
 ### Stockage bien confisqué
 
 - Pour accéder au stockage il faut effectuer un bTarget avec le 3èmes oeil sur les coffres spécifique. <br>
-- Les coffres servent à stocker les armes, munitions, radio et autres objets de services. <br>
+- Ce stockage permet de stocket tout les objets possible. <br>
 
 <div dir="ltr" style="margin-left:0pt;" align="center">
 
