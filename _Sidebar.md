@@ -32,7 +32,7 @@
                 <a class="sidebar-link" href="https://github.com/SOZ-Faut-etre-Sub/SOZ-FiveM-Server/wiki/CarlJR---Carl-Junior-Service">Carl Junior Service</a>
             </li>
             <li>
-                <a class="sidebar-link" href="#">Château Marius</a>
+                <a class="sidebar-link" href="https://github.com/SOZ-Faut-etre-Sub/SOZ-FiveM-Server/wiki/CM-Ch%C3%A2teau-Marius">Château Marius</a>
             </li>
             <li>
                 <a class="sidebar-link" href="#">Twitch News</a>
