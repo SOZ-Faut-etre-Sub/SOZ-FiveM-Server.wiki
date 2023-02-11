@@ -1,7 +1,6 @@
 <html>
 <body>
 
-
 <!--START FDO -->
 
 <b style="font-weight:normal;" id="docs-internal-guid-e6e82f72-7fff-7f1d-e9e6-935695ddb79b">
@@ -139,7 +138,7 @@
 
 | LSPD                                                | BCSO                                                |
 | --------------------------------------------------- | --------------------------------------------------- |
-| ![Vestiaire LSPD](https://i.imgur.com/2G5FJJu.jpeg) | ![Vestiaire BCSO](https://i.imgur.com/Z4I6jSE.jpeg) |
+| ![Vestiaire LSPD](https://i.imgur.com/PVvod8j.jpeg) | ![Vestiaire BCSO](https://i.imgur.com/EwfyzwR.jpeg) |
 
 </div>
 
@@ -156,7 +155,8 @@
 
 | LSPD                                                | BCSO                                                |
 | --------------------------------------------------- | --------------------------------------------------- |
-| ![Armurerie LSPD](https://i.imgur.com/2G5FJJu.jpeg) | ![Armurerie BCSO](https://i.imgur.com/Z4I6jSE.jpeg) |
+| ![Armurerie LSPD](https://i.imgur.com/WXAmGeZ.jpeg) | ![Armurerie BCSO](https://i.imgur.com/ygdtms1.jpeg) |
+| ![Armurerie LSPD](https://i.imgur.com/s7w7WCa.jpeg) | ![Armurerie BCSO](https://i.imgur.com/tjiJHcy.jpeg) |
 
 </div>
 
@@ -173,7 +173,20 @@
 
 | LSPD                                               | BCSO                                               |
 | -------------------------------------------------- | -------------------------------------------------- |
-| ![Stockage LSPD](https://i.imgur.com/2G5FJJu.jpeg) | ![Stockage BCSO](https://i.imgur.com/Z4I6jSE.jpeg) |
+| ![Stockage LSPD](https://i.imgur.com/fasxW0s.jpeg) | ![Stockage BCSO](https://i.imgur.com/BnIoCeM.jpeg) |
+
+</div>
+
+### Stockage bien confisqué
+
+- Pour accéder au stockage il faut effectuer un bTarget avec le 3èmes oeil sur les coffres spécifique. <br>
+- Les coffres servent à stocker les armes, munitions, radio et autres objets de services. <br>
+
+<div dir="ltr" style="margin-left:0pt;" align="center">
+
+| LSPD                                               | BCSO                                               |
+| -------------------------------------------------- | -------------------------------------------------- |
+| ![Stockage LSPD](https://i.imgur.com/ux6HEqR.jpeg) | ![Stockage BCSO](https://i.imgur.com/Cd5iBSF.jpeg) |
 
 </div>
 
