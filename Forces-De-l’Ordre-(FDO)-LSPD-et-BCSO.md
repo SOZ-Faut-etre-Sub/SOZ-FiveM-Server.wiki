@@ -121,7 +121,7 @@
 
 ### Prise de service
 
-- Pour prendre service, il faut se rendre au poste de police ou de sheriff, et effectuer un bTarget avec le 3èmes oeil sur le boitier. <br>
+- Pour prendre service, il faut se rendre au poste de police ou de sheriff, et effectuer un bTarget avec le 3èmes oeil sur l'ordinateur. <br>
 - Une fois la prise de service effectuée, les outils du poste sont accessibles (stockages, pompes, garages, vestiaires, armurerie, menu F3). <br>
 <div dir="ltr" style="margin-left:0pt;" align="center">
 
