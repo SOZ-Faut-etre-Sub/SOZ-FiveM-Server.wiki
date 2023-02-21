@@ -31,12 +31,14 @@
 
 ## Structures hiérarchiques
 
-- Les grades sont fixés par les Admin, ainsi que les salaires correspondants. <br>
+- Les grades sont fixés par les Admins, ainsi que les salaires correspondants. <br>
 - Les effectifs sont limités à 20 maximum par service. <br>
 - **Les deux services sont sous la responsabilité du Federal Bureau of Investigation (FBI).** <br> <br>
 
 <div dir="ltr" style="margin-left:0pt;" align="center">
+
 **Liste des grades, du plus gradé au moins gradé :** <br>
+
 
 | LSPD            | BCSO           |
 | --------------- | -------------- |
