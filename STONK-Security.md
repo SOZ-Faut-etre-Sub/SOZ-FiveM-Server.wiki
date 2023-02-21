@@ -119,8 +119,11 @@
 ### Livraison de conteneurs sécurisés
 
 - L’autre activité disponible aux agents de Stonk est la livraison de conteneur sécurisé. <br>
+
 - Pour cela, il doit se rendre à la secure Unit pour récupérer le conteneur. <br>
+
 - Chaque conteneur est livré une fois par heure, et il est possible de récupérer jusqu’à 8 conteneurs par jour. <br>
+
 - Chaque conteneur pèse lourd et est représenté par une caisse de 50kg. <br> <br>
 
 <div dir="ltr" style="margin-left:0pt;" align="center">
@@ -130,9 +133,13 @@
 | ![Secure Unit Batiment](https://i.imgur.com/ljscT3I.jpeg) | ![Secure Unit Zone](https://i.imgur.com/MSpyRee.jpeg) |
 
 </div>
+
 - Pour cela, il suffit de B-Target le PNJ (ici encerclé en rouge) pour récupérer le conteneur sécurisé. <br>
+
 - Une fois récupéré, il faut choisir d’ “Utiliser” le conteneur depuis l’inventaire afin d’afficher le point GPS d’un des trois lieux de livraison possible sur la carte (à savoir que le conteneur pèse lourd et est représenté par le joueur portant une malette). <br>
+
 - La zone de livraison change toute les 4 heures aléatoirement entre les 3 lieux. <br>
+
 - Une fois sur place, il suffit de B-Target le conteneur pour le déposer. <br> <br>
 
 <div dir="ltr" style="margin-left:0pt;" align="center">
@@ -162,14 +169,14 @@
 | Petit ATM      | 10 Min        | \$15.000    | \$5.000     |
 | ATM Entreprise | 15 Min        | \$30.000    | \$10.000    |
 
-- Un ATM d'entreprise est disponible dans chaque entreprise qui le souhaite et doit être allimenté par l'entreprise Stonk. <br>
-</div> <br> <br>
+Un ATM d'entreprise est disponible dans chaque entreprise qui le souhaite et doit être alimenté par l'entreprise Stonk. <br> <br>
 
+</div>
 ## Matériels de service
 
 ### Véhicules
 
-- La liste des véhicules est fixée par les Admin ainsi que leurs performances et leurs prix. <br>
+- La liste des véhicules est fixée par les Admins ainsi que leurs performances et leurs prix. <br>
 - Chaque véhicule possède deux Fréquences Radio Longue Portée (FLP), réglables via le menu **“Véhicule”** accessible avec la touche **DEBUT** une fois assis au poste conducteur/passager du véhicule. <br>
 
 <div dir="ltr" style="margin-left:0pt;" align="center">
