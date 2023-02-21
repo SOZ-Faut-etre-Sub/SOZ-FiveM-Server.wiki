@@ -82,10 +82,10 @@ Lieux des différents points de récolte du raisin. <br>
 
 | Zone        | Raisin               | Icone                                 |
 | ----------- | -------------------- | ------------------------------------- |
-| Zone Rouge  | Grappe de Cardinal   | ![x](https://i.imgur.com/Pos2TDQ.png) |
-| Zone Violet | Grappe de Muscat     | ![x](https://i.imgur.com/EwHv8IB.png) |
-| Zone Bleu   | Grappe de Centennial | ![x](https://i.imgur.com/dxb4lrZ.png) |
-| Zone Vert   | Grappe de Chasselas  | ![x](https://i.imgur.com/dxb4lrZ.png) |
+| Zone Rouge  | Grappe de Cardinal   | ![Grappe de Cardinal](https://i.imgur.com/KYASHbl.png) |
+| Zone Violet | Grappe de Muscat     | ![Grappe de Muscat](https://i.imgur.com/X3SrcBa.png) |
+| Zone Bleu   | Grappe de Centennial | ![Grappe de Centennial](https://i.imgur.com/cJsXG3Q.png) |
+| Zone Vert   | Grappe de Chasselas  | ![Grappe de Chasselas](https://i.imgur.com/ykiKcXq.png) |
 
 </div>
 <br><br>
@@ -103,9 +103,9 @@ Zone de récolte (bTarget sur la porte) <br>
 
 | Items            | Heures           | Icone                                 |
 | ---------------- | ---------------- | ------------------------------------- |
-| Lait entier      | De minuit à 7h59 | ![x](https://i.imgur.com/Pos2TDQ.png) |
-| Lait demi-écrémé | De 8h00 à 15h59  | ![x](https://i.imgur.com/EwHv8IB.png) |
-| Lait écrémé      | De 16h00 à 23h59 | ![x](https://i.imgur.com/dxb4lrZ.png) |
+| Lait entier      | De minuit à 7h59 | ![Lait Entier](https://i.imgur.com/Pos2TDQ.png) |
+| Lait demi-écrémé | De 8h00 à 15h59  | ![Lait Demi écrémé](https://i.imgur.com/EwHv8IB.png) |
+| Lait écrémé      | De 16h00 à 23h59 | ![Lait écrémé](https://i.imgur.com/dxb4lrZ.png) |
 
 </div>
 
