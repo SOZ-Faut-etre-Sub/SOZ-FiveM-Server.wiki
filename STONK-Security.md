@@ -172,6 +172,8 @@
 Un ATM d'entreprise est disponible dans chaque entreprise qui le souhaite et doit être alimenté par l'entreprise Stonk. <br> <br>
 
 </div>
+<br>
+
 ## Matériels de service
 
 ### Véhicules
