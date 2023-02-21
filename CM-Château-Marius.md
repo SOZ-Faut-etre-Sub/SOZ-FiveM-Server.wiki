@@ -31,7 +31,7 @@ Ordinateur servant à la prise de service.
 
 Frigo pour le stockage des différents Jus, Fromage, Lait etc.
 
-![Frigo](x) <br>
+![Frigo](https://i.imgur.com/pEBalEe.jpeg) <br>
 
 Shop d'entreprise.
 
