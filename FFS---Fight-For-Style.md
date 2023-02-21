@@ -24,12 +24,18 @@
 
 ## Le Travail
 
+<div dir="ltr" style="margin-left:0pt;" align="center">
+
 ![Menu F3](https://i.imgur.com/Mx3tgg1.png) <br>
+
+</div>
 
 - Le véhicule utilisé par l’entreprise est un Rumpo
 - La zone de récolte des balles de cotons (matière première principale via farm) est disponible dans le Menu ouvrable avec la touche F3
 
 ### Récolte
+
+<div dir="ltr" style="margin-left:0pt;" align="center">
 
 | Bâtiment                                    | Localisation                                     |
 | ------------------------------------------- | ------------------------------------------------ |
@@ -37,51 +43,76 @@
 
 Récolte des balles de coton : <br>
 
-- Une fois arrivé à l'entrepôt, le joueur doit se positionner au niveau de la porte et une action sera disponible via le 3ème Oeil (alt) **Action effectué en quelque seconde**
+</div>
+
+- Une fois arrivé à l'entrepôt, le joueur doit se positionner au niveau de la porte et une action sera disponible via le 3ème Oeil (alt) **Action effectuée en quelque seconde**
 - Le joueur peut charger son véhicule de travail et récolter autant de balles de coton dans la limite de poids de son inventaire/coffre.
 - Une fois le véhicule rempli, le joueur se dirige à nouveau vers l’entreprise.
 
 ### Transformation
 
-- Dans la salle principale de l’entreprise, le joueur peut trouver les tables de transformation. Via le 3ème oeil, le joueur peut transformer toutes les matières premières en matières utilisables pour la confections des différents vêtement/chaussures
-- Une action courte est disponible pour chaque type de matière première. <br>
+- Dans la salle principale de l’entreprise, le joueur peut trouver les tables de transformation. Via le 3ème oeil, le joueur peut transformer toutes les matières premières en matières utilisables pour la confection des différents vêtement/chaussures
+- Une courte action est disponible pour chaque type de matière première. <br>
 - Les actions ne sont disponibles que si les ingrédients nécessaires sont dans l'inventaire du joueur. <br> <br>
+
+<div dir="ltr" style="margin-left:0pt;" align="center">
 
 ![Salle de transformation](https://i.imgur.com/Kji20bd.png) <br>
 
+</div>
+
 - Toutes les recettes sont accessibles via le Menu ouvrable F3
 
-- TODO: Ajouter une image du menu F3 <br> <br>
+<div dir="ltr" style="margin-left:0pt;" align="center">
+
+![Menu F3 recettes](https://i.imgur.com/Zf64OYB.gif)
+
   Balles de coton => Fibre Naturelle <br>
   Planche de Bois => Fibre Artificielle<br>
   Pétrole conditionné => Fibre Synthétique<br>
   Sève => Latex<br>
   Peau Animal => Cuir <br> <br>
 
-- Ces matières premières sont ensuite utilisé par le joueur à différents postes pour créer les vêtements et chaussures via des actions du 3ème oeil (alt) <br>
+</div>
+
+- Ces matières premières sont ensuite utilisées par le joueur à différents postes pour créer les vêtements et chaussures via des actions du 3ème oeil (alt) <br>
 - Une action différente est disponible pour chaque type de vêtement/chaussures, d’une durée moyenne. <br> <br>
 
 #### Poste de fabrication de chaussures
 
-- Latex + Cuir => Chaussure ou Chaussure de luxe <br>
+<div dir="ltr" style="margin-left:0pt;" align="center">
 
-![Poste de fabrication de chaussure](https://i.imgur.com/wxZYyuz.png) <br> <br>
+![Poste de fabrication de chaussure](https://i.imgur.com/wxZYyuz.png) <br>
+
+Latex + Cuir => Chaussure ou Chaussure de luxe <br><br>
+
+</div>
 
 #### Poste de fabrication de vêtements classique
+
+<div dir="ltr" style="margin-left:0pt;" align="center">
+
+![Poste de fabrication de vêtement](https://i.imgur.com/Ybkzcq5.png) <br>
 
 Fibre Naturelle => Haut/Pantalon/Sous-vêtement <br>
 Fibre Artificielle =>Pantalon <br>
 Fibre Synthétique => Haut <br>
-Haut + Pantalon => Tenue de travail <br>
-![Poste de fabrication de vêtement](https://i.imgur.com/Ybkzcq5.png) <br> <br>
+Haut + Pantalon => Tenue de travail <br><br>
+
+</div>
 
 #### Poste de fabrication de vêtement luxueux
 
+<div dir="ltr" style="margin-left:0pt;" align="center">
+
+![Poste de fabrication de vêtement de luxe](https://i.imgur.com/JgfH58D.png) <br>
+
 Fibre Naturelle => Haut/Pantalon/Sous-vêtement de luxe <br>
 Fibre Artificielle => Pantalon de luxe <br>
-Fibre Synthétique => Haut de luxe <br>
+Fibre Synthétique => Haut de luxe <br><br>
 
-![Poste de fabrication de vêtement de luxe](https://i.imgur.com/JgfH58D.png) <br> <br>
+</div>
+
 
 #### Tenue de travail
 
@@ -90,7 +121,7 @@ Fibre Synthétique => Haut de luxe <br>
 
 ### Distribution
 
-- La distribution des vêtements/chaussures se fait via un bTarget (alt) sur le PNJ des différentes boutique. <br>
+- La distribution des vêtements/chaussures se fait via un bTarget (alt) sur le PNJ des différentes boutiques. <br>
 - Les vêtements/chaussures classiques doivent être livrés dans les Binco et SubUrban. <br>
 - Les vêtements/chaussures de luxe doivent être livrés dans les Ponsonbys. <br>
 - L’entreprise gagne de l’argent lors de la livraison de vêtement en magasin. <br>
@@ -109,20 +140,22 @@ Fibre Synthétique => Haut de luxe <br>
 
 #### Entreprise
 
-- Chaque entreprise (privé et publique) possède une ou plusieurs vestiaire. <br>
+- Chaque entreprise (privées et publiques) possède une ou plusieurs vestiaires. <br>
 - FFS dispose d’une action via le 3ème oeil sur les vestiaires permettant de déplacer les tenues de travail dans les vestiaires. <br>
-- Cette action ouvre un inventaire qui permet aux employés de FFS d’ajouter ou retirer des tenues de travail du vestiaires. <br>
+- Cette action ouvre un inventaire qui permet aux employés de FFS d’ajouter ou retirer des tenues de travail du vestiaire. <br>
 - Lorsqu’une personne se change, cela consomme une tenue de travail. <br>
-- Se changer avec la tenue civil ne consomme pas de tenue de travail. <br>
-- Lorsqu’il n’y a plus de tenue de travail, seulement la tenue civil peut être sélectionné. <br>
-- Une action via le 3ème oeil est disponible pour les employés des entreprises afin de savoir le nombre de tenue de travail restante dans le vestiaire. <br>
+- Se changer avec la tenue civile ne consomme pas de tenue de travail. <br>
+- Lorsqu’il n’y a plus de tenue de travail, seulement la tenue civile peut être sélectionné. <br>
+- Une action via le 3ème oeil est disponible pour les employés des entreprises afin de savoir le nombre de tenues de travail restantes dans le vestiaire. <br>
+
+<div dir="ltr" style="margin-left:0pt;" align="center">
 
 ![Vestiaire](https://i.imgur.com/LAG9VTH.png) <br>
-![Vestiaire intéraction](https://i.imgur.com/Q9Kygur.png) <br> <br>
+![Vestiaire intéraction](https://i.imgur.com/Q9Kygur.png) <br> <br> </div>
 
 #### Stock
 
-- À chaque reboot, les stocks des magasins sont réduits afin de donner une impression de consommation de l'île. <br>
+- À chaque reboot, les stocks des magasins sont réduits pour donner une impression de consommation de l'île. <br>
 - Les stocks sont aussi réduits à chaque achat de vêtements dans les magasins par les joueurs. <br>
 
 ### Les Objets
@@ -150,13 +183,14 @@ Fibre Synthétique => Haut de luxe <br>
 </div>
 
 ## Véhicules
+<div dir="ltr" style="margin-left:0pt;" align="center"> 
 
 ![Photo Rumpo FFS](https://i.imgur.com/qMvutZw.png) <br>
 **Rumpo** <br>
 
 **Code du véhicule :** rumpo4 <br>
 
-- Le Rumpo est le véhicule de service pour les livraions de l'entreprise. <br> <br>
+Le Rumpo est le véhicule de service pour les livraisons de l'entreprise. <br> <br></div>
 
 </b>
 <!--END FFS -->
