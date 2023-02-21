@@ -24,7 +24,7 @@
 
 ## Structures hiérarchiques
 
-- Les grades sont fixés par les Admin, ainsi que les salaires correspondants. <br>
+- Les grades sont fixés par les Admins, ainsi que les salaires correspondants. <br>
 - Les effectifs sont limités à 25 maximum par service. <br>
 - **Le service est sous la responsabilité du Federal Bureau of Investigation (FBI).** <br> <br>
 
