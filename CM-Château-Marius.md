@@ -103,9 +103,9 @@ Zone de récolte (bTarget sur la porte) <br>
 
 | Items            | Heures           | Icone                                 |
 | ---------------- | ---------------- | ------------------------------------- |
-| Lait entier      | De minuit à 7h59 | ![Lait Entier](https://i.imgur.com/Pos2TDQ.png) |
-| Lait demi-écrémé | De 8h00 à 15h59  | ![Lait Demi écrémé](https://i.imgur.com/EwHv8IB.png) |
-| Lait écrémé      | De 16h00 à 23h59 | ![Lait écrémé](https://i.imgur.com/dxb4lrZ.png) |
+| Lait entier      | De minuit à 7h59 | ![Lait Entier](https://i.imgur.com/k32MOu8.png) |
+| Lait demi-écrémé | De 8h00 à 15h59  | ![Lait Demi écrémé](https://i.imgur.com/meRuRrC.png) |
+| Lait écrémé      | De 16h00 à 23h59 | ![Lait écrémé](https://i.imgur.com/td2KTKL.png) |
 
 </div>
 
