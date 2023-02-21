@@ -49,7 +49,7 @@
 ### Remplissage des banques
 
 - Le travail de base chez Stonk se caractérise en deux étapes La collecte et le remplissage. <br>
-- Il est aussi possible de revendre les sacs pour rapporter de l’argent si tous les établissement bancaires sont pleins. <br>
+- Il est aussi possible de revendre les sacs pour rapporter de l’argent si tous les établissements bancaires sont pleins. <br>
 - Lors d’une tournée, un agent peut passer dans tous les commerces disponibles pour récupérer des sacs d’argents (petit, moyen ou grand). <br>
 - Chaque commerce aura un type de sac spécifique et une durée avant que le joueur puisse de-nouveau récupérer auprès de celui-ci. <br> <br>
 
@@ -73,14 +73,14 @@
 <br> <br>
 
 - Il est aussi possible de collecter des sacs de bijoux à la bijouterie. <br>
-- Ceux-là sont récoltable une fois par reboot de serveur. <br>
+- Ceux-là sont récoltables une fois par reboot de serveur. <br>
 
 - Pour chaque récolte, le joueur reçoit 5 sacs du type associé au magasin, à raison de 3 secondes par sac. <br> <br>
 
 ### Remplissage
 
 - Une fois les sacs collectés, il faut les déposer dans les banques. <br>
-- Pour cela, il faut B-Target le guichetier de la banque (ou bien l’ATM le cas échéant) et choisir “Remplir” avec au moins un sac d’argent sur lui (sachant qu’il existe 3 options, une pour chaque type de sacs, mais qu’elles ne seront proposés au joueur que s’il possède les sacs en question). <br>
+- Pour cela, il faut B-Target le guichetier de la banque (ou bien l’ATM le cas échéant) et choisir “Remplir” avec au moins un sac d’argent sur lui (sachant qu’il existe 3 options, une pour chaque type de sacs, mais qu’elles ne seront proposées au joueur que s’il possède les sacs en question). <br>
 
 <div dir="ltr" style="margin-left:0pt;" align="center">
 
