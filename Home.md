@@ -12,7 +12,7 @@
 | Entreprise Publique                                                                                                                          | Entreprise Privée                                                                                                                          |
 | -------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
 | [![Service Publique](https://i.imgur.com/6fRwiKQ.png)](https://github.com/SOZ-Faut-etre-Sub/SOZ-FiveM-Server/wiki/Entreprise-Service-public) | [![Entreprise Privée](https://i.imgur.com/gFvyKYH.png)](https://github.com/SOZ-Faut-etre-Sub/SOZ-FiveM-Server/wiki/Entreprise-Priv%C3%A9e) |
-| Toutes les informations sur nos 3 services.                                                                                                  | EN CONSTRUCTION                                                                                                                            |
+| Toutes les informations, les services publics.                                                                                                  | EN CONSTRUCTION                                                                                                                            |
 
 </div>
 </b>
