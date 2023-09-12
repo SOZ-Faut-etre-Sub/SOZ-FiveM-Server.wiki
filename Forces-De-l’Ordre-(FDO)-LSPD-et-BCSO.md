@@ -49,7 +49,7 @@
 | Lieutenant      | Major          |
 | Sergeant        | Senior         |
 | Officier        | Junior         |
-| Cadet           |                |
+| Cadet           | Recrue |
 
 </div>
 <br> <br>
