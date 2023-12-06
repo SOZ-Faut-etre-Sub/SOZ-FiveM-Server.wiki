@@ -26,7 +26,7 @@ L’essentiel du travail de BAUN consiste à réaliser des cocktails pour ensuit
 <div dir="ltr" style="margin-left:0pt;" align="center">
 
 <!-- Lien pour l'image des points de récolte et vente -->
-![Points de récolte et vente](lien_vers_image_points_recolte_vente)
+![Menu Entreprise F3](https://i.imgur.com/mifjDkM.png)
 
 </div>
 
@@ -39,7 +39,7 @@ Chaque bâtiment comporte les éléments pour la prise de service, la confection
 <div dir="ltr" style="margin-left:0pt;" align="center">
 
 <!-- Lien pour l'image des vestiaires -->
-![Vestiaires du BAHAMA MAMA](lien_vers_image_vestiaires_bahama_mama)
+![Vestiaires du BAHAMA MAMA](https://i.imgur.com/YotJ0Fz.png)
 
 </div>
 
@@ -48,7 +48,7 @@ Chaque bâtiment comporte les éléments pour la prise de service, la confection
 <div dir="ltr" style="margin-left:0pt;" align="center">
 
 <!-- Lien pour l'image de la prise de service -->
-![Prise de service](lien_vers_image_prise_service)
+![Prise de service](https://i.imgur.com/t8HpS0T.png)
 
 </div>
 
@@ -57,7 +57,7 @@ Chaque bâtiment comporte les éléments pour la prise de service, la confection
 <div dir="ltr" style="margin-left:0pt;" align="center">
 
 <!-- Lien pour l'image des coffres saveur -->
-![Coffres saveur](lien_vers_image_coffres_saveur)
+![Coffres saveur](https://i.imgur.com/0rdwqNl.png)
 
 </div>
 
@@ -66,7 +66,7 @@ Chaque bâtiment comporte les éléments pour la prise de service, la confection
 <div dir="ltr" style="margin-left:0pt;" align="center">
 
 <!-- Lien pour l'image des coffres alcools -->
-![Coffres alcools](lien_vers_image_coffres_alcools)
+![Coffres alcools](https://i.imgur.com/7gO7SdY.png)
 
 </div>
 
@@ -74,11 +74,11 @@ Chaque bâtiment comporte les éléments pour la prise de service, la confection
 
 <div dir="ltr" style="margin-left:0pt;" align="center">
 
-<!-- Tableau avec deux zones photo et deux zones écriture -->
-Coffre fourniture BAHAMA <br>
-![Coffre fourniture BAHAMA](lien_vers_image_coffre_fourniture_bahama)
-Coffre fourniture YELLOWJACK <br>
-![Coffre fourniture YELLOWJACK](lien_vers_image_coffre_fourniture_yellowjack)
+<!-- Tableau avec 2 colonnes et 2 lignes -->
+| Coffre fourniture BAHAMA | Coffre fourniture YELLOWJACK |
+| ------------------------ | ----------------------------- |
+| ![Coffre BAHAMA](https://i.imgur.com/LdFKJ90.png) | ![Coffre YELLOWJACK](https://i.imgur.com/hhGDgmq.png) |
+
 
 </div>
 
@@ -86,25 +86,26 @@ Coffre fourniture YELLOWJACK <br>
 
 <div dir="ltr" style="margin-left:0pt;" align="center">
 
-<!-- Tableau avec deux zones photo et deux zones écriture -->
-Frigo du BAHAMA MAMA <br>
-![Frigo du BAHAMA MAMA](lien_vers_image_frigo_bahama_mama)
-Réserve du BAHAMA MAMA <br>
-![Réserve du BAHAMA MAMA](lien_vers_image_reserve_bahama_mama)
+<!-- Tableau avec 2 colonnes et 2 lignes -->
+| Frigo du BAHAMA MAMA | Réserve du BAHAMA MAMA |
+| --------------------- | ---------------------- |
+| ![Frigo BAHAMA MAMA](https://i.imgur.com/QNFy8Pt.png) | ![Réserve BAHAMA MAMA](https://i.imgur.com/BwqfPnV.png) |
+
 
 </div>
 
 ### Coffre d’argent patron
 
 BAUN a un unique coffre d’argent dans l’enceinte du BAHAMA MAMA.
+![Coffre patron](https://i.imgur.com/QKgsM48.png)
 
 <div dir="ltr" style="margin-left:0pt;" align="center">
 
-<!-- Tableau avec deux zones photo et deux zones écriture -->
-Coffre patron du BAHAMA MAMA <br>
-![Coffre patron du BAHAMA MAMA](lien_vers_image_coffre_patron_bahama_mama)
-Coffre patron du UNICORN <br>
-![Coffre patron du UNICORN](lien_vers_image_coffre_patron_unicorn)
+<!-- Tableau avec 2 colonnes et 2 lignes -->
+| Coffre patron du BAHAMA MAMA | Coffre patron du UNICORN |
+| ---------------------------- | ------------------------ |
+| ![Coffre BAHAMA MAMA](https://i.imgur.com/ckyCIXI.png) | ![Coffre UNICORN](https://i.imgur.com/wHF0KB6.png) |
+
 
 </div>
 
@@ -115,7 +116,7 @@ Une boutique patron est disponible dans les établissements pour acheter des mic
 <div dir="ltr" style="margin-left:0pt;" align="center">
 
 <!-- Lien pour l'image du shop patron -->
-![Shop patron](lien_vers_image_shop_patron)
+![Shop patron](https://i.imgur.com/iI8UX8a.png)
 
 </div>
 
@@ -126,12 +127,10 @@ Pour confectionner des cocktails, il faut activer le b-target sur une prop spéc
 <div dir="ltr" style="margin-left:0pt;" align="center">
 
 <!-- Tableau avec trois zones photo et trois zones écriture -->
-Shaker (BAHAMA) <br>
-![Shaker (BAHAMA)](lien_vers_image_shaker_bahama)
-Machine à café (YELLOWJACK) <br>
-![Machine à café (YELLOWJACK)](lien_vers_image_machine_cafe_yellowjack)
-Menu de confection de BAUN <br>
-![Menu de confection de BAUN](lien_vers_image_menu_confection_baun)
+| Shaker (BAHAMA) | Machine à café (YELLOWJACK) | Menu de confection de BAUN |
+| --------------- | --------------------------- | -------------------------- |
+| ![Shaker BAHAMA](https://i.imgur.com/Lqgmz8M.png) | ![Machine à café YELLOWJACK](https://i.imgur.com/thIaVjC.png) | ![Menu de confection BAUN](https://i.imgur.com/LKJyWJ6.png) |
+
 
 </div>
 
@@ -139,39 +138,40 @@ Menu de confection de BAUN <br>
 
 ### Récolte d’alcools
 
+On y récolte l’item “Caisse d'alcools" qui permet de remplir le coffre d'alcool à l’aide d’un b-target “restocker”. <br>
+Les items obtenus sont : 2 vodka, 2 gin, 2 Tequila, 2 Whisky, 2 Cognac, 2 Rhum.
+
 <div dir="ltr" style="margin-left:0pt;" align="center">
 
-<!-- Tableau avec deux zones photo -->
-Caisse d’alcools <br>
-![Caisse d’alcools](lien_vers_image_caisse_alcools)
+![Zone Récolte alcool](https://i.imgur.com/N4zMLdv.png) ![Zone Récolte alcool](https://i.imgur.com/72cVG66.png)
 
 </div>
 
 ### Récolte de saveurs
 
+On y récolte l’item “Caisse de saveurs” qui permet de remplir le coffre de saveurs à l’aide d’un b-target “restocker”. <br>
+Les items obtenus sont  : 5 Citron Vert, 10 Sucre de canne, 5 Jus d'ananas, 5 Jus de coco, 6 Canelle, 5 Jus de fraise, 5 Jus D'orange, 5 Jus de pomme.
+
 <div dir="ltr" style="margin-left:0pt;" align="center">
 
-<!-- Tableau avec deux zones photo -->
-Caisse de saveurs <br>
-![Caisse de saveurs](lien_vers_image_caisse_saveurs)
+![Zone Récolte caisse de saveurs](https://i.imgur.com/XnzH1QY.png) ![Zone Récolte Caisse de saveurs](https://i.imgur.com/LGUAOh5.png)
 
 </div>
 
 ### Récolte de fournitures
+On y récolte l’item “Caisse de fournitures”permet de remplir le coffre de fournitures à l’aide d’un b-target “restocker”. <br>
+Les items obtenus sont : 10 Pailles, 35 Glaçons, 12 Tranches de fruit, 10 Tumblers.
 
 <div dir="ltr" style="margin-left:0pt;" align="center">
-
-<!-- Tableau avec deux zones photo -->
-Caisse de fournitures BAHAMA <br>
-![Caisse de fournitures BAHAMA](lien_vers_image_caisse_fournitures_bahama)
-Caisse de fournitures YELLOWJACK <br>
-![Caisse de fournitures YELLOWJACK](lien_vers_image_caisse_fournitures_yellowjack)
+![Zone Récolte fournitures](https://i.imgur.com/QkUGTrJ.png) ![Zone Récolte fournitures](https://i.imgur.com/8SHNiDk.png)
 
 </div>
 
 ## Livre de recette de Cocktails
 
-Dans le menu F3, les employés de BAUN ont accès à un livre de recettes pour tous leurs cocktails. Les recettes de chaque cocktail sont les suivantes :
+Dans le menu F3, les employés de BAUN ont accès à un livre de recettes pour tous leurs cocktails. <br>
+
+Les recettes de chaque cocktail sont les suivantes :
 
 - Narito :
   - 1 Rhun
@@ -305,5 +305,5 @@ Dans le menu F3, les employés de BAUN ont accès à un livre de recettes pour t
 <!-- Tableau avec 3 colonnes et 2 lignes -->
 | Nom du véhicule   | Code    | Photo                                       |
 | ------------------ | ------- | -------------------------------------------- |
-| Youga 4x4          | Youga3   | ![Youga 4x4](lien_vers_photo_youga_4x4)      |
-| Bus du festival    | pbus2   | ![Bus du festival](lien_vers_photo_bus)      |
+| Youga 4x4          | Youga3   | ![Youga 4x4](https://i.imgur.com/YikEfUC.png)      |
+| Bus du festival    | pbus2   | ![Bus du festival](https://i.imgur.com/8vIMgoa.png)      |
