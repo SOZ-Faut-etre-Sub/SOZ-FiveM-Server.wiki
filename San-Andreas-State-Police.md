@@ -88,6 +88,7 @@ Trois choix possibles :
 - Ouvrir mon casier : pour accéder à son casier personnel.
 - Vérifier le stock : pour vérifier le nombre de tenue de service encore disponible dans le vestiaire.
 <br>
+
 ![Vestiaire](https://i.imgur.com/MesiJct.jpeg)
 
 
