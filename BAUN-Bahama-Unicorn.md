@@ -96,7 +96,7 @@ Chaque bâtiment comporte les éléments pour la prise de service, la confection
 
 ### Coffre d’argent patron
 
-BAUN a un unique coffre d’argent dans l’enceinte du BAHAMA MAMA.
+BAUN a un unique coffre d’argent dans l’enceinte du BAHAMA MAMA. <br>
 ![Coffre patron](https://i.imgur.com/QKgsM48.png)
 
 <div dir="ltr" style="margin-left:0pt;" align="center">
