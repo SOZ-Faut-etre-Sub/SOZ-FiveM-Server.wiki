@@ -15,7 +15,7 @@
 
 | BB                                                                                                                  | UPW                                          | PAWL                                          | NG                                          | BAUN                                          |
 | ------------------------------------------------------------------------------------------------------------------- | -------------------------------------------- | --------------------------------------------- | ------------------------------------------- | --------------------------------------------- |
-| [![BB](https://i.imgur.com/XjVOZjS.png)](https://github.com/SOZ-Faut-etre-Sub/SOZ-FiveM-Server/wiki/BB---Blue-Bird) | [![UPW](https://i.imgur.com/oYBxIdo.png)](#) | [![PAWL](https://i.imgur.com/4bWdf80.png)](#) | [![NG](https://i.imgur.com/nreyTsk.png)](#) | [![BAUN](https://i.imgur.com/vzeqA6S.png)](#) |
+| [![BB](https://i.imgur.com/XjVOZjS.png)](https://github.com/SOZ-Faut-etre-Sub/SOZ-FiveM-Server/wiki/BB---Blue-Bird) | [![UPW](https://i.imgur.com/oYBxIdo.png)](#) | [![PAWL](https://i.imgur.com/4bWdf80.png)](#) | [![NG](https://i.imgur.com/nreyTsk.png)](https://github.com/SOZ-Faut-etre-Sub/SOZ-FiveM-Server/wiki/New-Gahray) | [![BAUN](https://i.imgur.com/vzeqA6S.png)](#) |
 
 </div>
 </b>
