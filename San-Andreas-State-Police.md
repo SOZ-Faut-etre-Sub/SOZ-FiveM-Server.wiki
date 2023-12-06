@@ -47,8 +47,6 @@ Le service est sous la responsabilité du Federal Bureau of Investigation (FBI) 
 
 ### Équipement
 
-### Équipement
-
 | Nom de l'équipement | Item ID | Description |
 | ------------------- | ------- | ----------- |
 | SASP 1 | armor type=sasp1 label=SASP1 | Gilet par balle utilisable pour se protéger des balles, ajoute une armure au joueur. |
@@ -69,7 +67,7 @@ Le service est sous la responsabilité du Federal Bureau of Investigation (FBI) 
 | Pince policière | police_pliers | Permet de couper le Zip d’un autre joueur zippé (Via le B-Target). |
 
 
-## Services
+## Services et Zone
 
 ### Prise de service
 
