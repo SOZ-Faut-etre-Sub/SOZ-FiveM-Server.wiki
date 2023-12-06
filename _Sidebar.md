@@ -53,7 +53,7 @@
                 <a class="sidebar-link" href="https://github.com/SOZ-Faut-etre-Sub/SOZ-FiveM-Server/wiki/NG-New-Gahray">New Gahray</a>
             </li>
             <li>
-                <a class="sidebar-link" href="#">Bahama Unicorn</a>
+                <a class="sidebar-link" href="https://github.com/SOZ-Faut-etre-Sub/SOZ-FiveM-Server/wiki/BAUN-Bahama-Unicorn">Bahama Unicorn</a>
             </li>
         </ul>
     </li>
