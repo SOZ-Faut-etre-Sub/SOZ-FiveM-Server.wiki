@@ -50,7 +50,7 @@
                 <a class="sidebar-link" href="#">Pipe and Wooden Leg</a>
             </li>
             <li>
-                <a class="sidebar-link" href="[#](https://github.com/SOZ-Faut-etre-Sub/SOZ-FiveM-Server/wiki/New-Gahray)">New Gahray</a>
+                <a class="sidebar-link" href="https://github.com/SOZ-Faut-etre-Sub/SOZ-FiveM-Server/wiki/New-Gahray">New Gahray</a>
             </li>
             <li>
                 <a class="sidebar-link" href="#">Bahama Unicorn</a>
